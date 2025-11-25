@@ -1,4 +1,4 @@
-# 🚀 LLMOps Foundation for Amazon SageMaker AI LLM Fine-Tuning
+# 🚀 LLMOps Foundation on Amazon SageMaker AI
 
 > **Reference LLMOps implementation for fine-tuning and deploying HuggingFace language models on Amazon SageMaker AI**
 
